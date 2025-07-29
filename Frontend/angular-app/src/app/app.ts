@@ -1,12 +1,13 @@
 import { Component } from '@angular/core';
 import { MenuPlanComponent } from './menu-plan-component/menu-plan-component';
 import { CommonModule } from '@angular/common';
+import {RouterOutlet} from '@angular/router';
 
 @Component({
   selector: 'app-root',
   standalone: true,
-  imports: [CommonModule, MenuPlanComponent],
-  template: '<app-menu-plan></app-menu-plan>',
+  imports: [CommonModule, RouterOutlet],
+  template: '<router-outlet></router-outlet>',
   styleUrls: ['./app.css']
 })
 export class AppComponent {}

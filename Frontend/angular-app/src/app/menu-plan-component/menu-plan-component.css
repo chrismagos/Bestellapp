@@ -163,18 +163,17 @@
   cursor: not-allowed;
 }
 
-/* Responsive Anpassungen */
 @media (max-width: 768px) {
   .footer-grid {
     grid-template-columns: 1fr;
     gap: 1rem;
     text-align: center;
   }
-  
+
   .footer-item {
     justify-content: center;
   }
-  
+
   .checkout-btn {
     max-width: 100%;
     order: 3; /* Button nach unten verschieben */

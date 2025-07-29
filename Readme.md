@@ -5,9 +5,9 @@ Hier bitte immer die Änderungen Arbeiten und Tätigkeiten vermerken. Dies bitte
 Datum   Zeitaufwand     Titel                   Autor   genauere Beschreibung was wie gemacht wurde
 06.07   2.5 h          Menu-Page-frontend       Hons    Umsetzung der Menu Page für das Frontend. Umgesetzt mit                                                     der plan und item component und dem dazugehörigem Styling
 
+21.07   3 h            Menüplaner-frontend      Chris   Umsetzung der grundsätzlichen Struktur und Styling der Frontend                                                Page des Menüplaners.
 
-
-
+24.07   1 h            Menüplaner-frontend 2    Chris   Verbesserung des Stylings des Menüplaners.
 
 
 
